@@ -1,0 +1,24 @@
+{
+  "player": {
+    "armor": "db71107c5e4646a5.png",
+    "gold": "91f097f8d92848bc.png",
+    "gasket": "f1356aca47b5986e.png",
+    "suit": "2dfecda12474cb13.png",
+    "skin": "27128b1fe52a4f3b.png",
+    "face": "286229557002214e.png",
+    "visor": "ec184f7a4c217b91.png",
+    "steel": "797a2c7642b4ec6b.png",
+    "glove": "497c43078731ef7b.png"
+  },
+  "ship": {
+    "armor": "db71107c5e4646a5.png",
+    "gold": "91f097f8d92848bc.png",
+    "gasket": "f1356aca47b5986e.png",
+    "suit": "2dfecda12474cb13.png",
+    "skin": "27128b1fe52a4f3b.png",
+    "face": "286229557002214e.png",
+    "visor": "ec184f7a4c217b91.png",
+    "steel": "797a2c7642b4ec6b.png",
+    "glove": "497c43078731ef7b.png"
+  }
+}

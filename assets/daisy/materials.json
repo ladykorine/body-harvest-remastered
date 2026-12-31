@@ -1,0 +1,39 @@
+{
+  "armor": {
+    "antenna": "b23144f26b59db47.png",
+    "armor_arm": "c4ad80cce35e07b0.png",
+    "armor_back": "7a672e820f9fc08a.png",
+    "armor_belt": "e783a961ebdb849f.png",
+    "armor_belt_back": "86f0bc889a753007.png",
+    "armor_body": "5b92bfe21cee86ab.png",
+    "armor_leg": "0755dafbe396c3ec.png",
+    "armor_pauldron": "c7631047b9d7b13c.png",
+    "armor_pauldron_right": "093e2d34b36405ab.png",
+    "armor_rim": "ee757735749b6c36.png",
+    "band": "c90e5cef9b52a1e9.png",
+    "bezel": "ee757735749b6c36.png",
+    "collar": "0546da7f98d20d1c.png",
+    "cowl": "733d181e63acb969.png",
+    "dark": "9267ee1ba4001a50.png",
+    "face": "8f681af446cbe048.png",
+    "hair": "11123ad96adfde10.png",
+    "reactor": "df2a9755cba052c1.png",
+    "signal": "78ef1271e2fdf3a4.png",
+    "armor_enamel": "eae30758a8630016.png"
+  },
+  "ship": {
+    "band": "c90e5cef9b52a1e9.png",
+    "bezel": "ee757735749b6c36.png",
+    "cowl": "733d181e63acb969.png",
+    "dark": "9267ee1ba4001a50.png",
+    "face": "8f681af446cbe048.png",
+    "hair": "11123ad96adfde10.png",
+    "ship_arm": "f3ed29a673f50f4a.png",
+    "ship_back": "d37ebc341e46cf3c.png",
+    "ship_body": "1b168427ceb529d5.png",
+    "ship_leg": "a8b2eb50738af297.png",
+    "skin": "fd1fa506010dca7e.png",
+    "ship_binding": "cd8a5757d8ad63d2.png",
+    "ship_satin": "d3bb0a909d7bae17.png"
+  }
+}

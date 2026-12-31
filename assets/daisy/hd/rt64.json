@@ -1,0 +1,218 @@
+{
+  "configuration": {
+    "defaultOperation": "preload",
+    "defaultShift": "none",
+    "hashVersion": 5,
+    "configurationVersion": 3
+  },
+  "textures": [
+    {
+      "path": "c90e5cef9b52a1e9.png",
+      "hashes": {
+        "rt64": "c90e5cef9b52a1e9"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "ee757735749b6c36.png",
+      "hashes": {
+        "rt64": "ee757735749b6c36"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "733d181e63acb969.png",
+      "hashes": {
+        "rt64": "733d181e63acb969"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "9267ee1ba4001a50.png",
+      "hashes": {
+        "rt64": "9267ee1ba4001a50"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "8f681af446cbe048.png",
+      "hashes": {
+        "rt64": "8f681af446cbe048"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "11123ad96adfde10.png",
+      "hashes": {
+        "rt64": "11123ad96adfde10"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "f3ed29a673f50f4a.png",
+      "hashes": {
+        "rt64": "f3ed29a673f50f4a"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "d37ebc341e46cf3c.png",
+      "hashes": {
+        "rt64": "d37ebc341e46cf3c"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "1b168427ceb529d5.png",
+      "hashes": {
+        "rt64": "1b168427ceb529d5"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "a8b2eb50738af297.png",
+      "hashes": {
+        "rt64": "a8b2eb50738af297"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "fd1fa506010dca7e.png",
+      "hashes": {
+        "rt64": "fd1fa506010dca7e"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "cd8a5757d8ad63d2.png",
+      "hashes": {
+        "rt64": "cd8a5757d8ad63d2"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "d3bb0a909d7bae17.png",
+      "hashes": {
+        "rt64": "d3bb0a909d7bae17"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "b23144f26b59db47.png",
+      "hashes": {
+        "rt64": "b23144f26b59db47"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "c4ad80cce35e07b0.png",
+      "hashes": {
+        "rt64": "c4ad80cce35e07b0"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "7a672e820f9fc08a.png",
+      "hashes": {
+        "rt64": "7a672e820f9fc08a"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "e783a961ebdb849f.png",
+      "hashes": {
+        "rt64": "e783a961ebdb849f"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "86f0bc889a753007.png",
+      "hashes": {
+        "rt64": "86f0bc889a753007"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "5b92bfe21cee86ab.png",
+      "hashes": {
+        "rt64": "5b92bfe21cee86ab"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "0755dafbe396c3ec.png",
+      "hashes": {
+        "rt64": "0755dafbe396c3ec"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "c7631047b9d7b13c.png",
+      "hashes": {
+        "rt64": "c7631047b9d7b13c"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "093e2d34b36405ab.png",
+      "hashes": {
+        "rt64": "093e2d34b36405ab"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "0546da7f98d20d1c.png",
+      "hashes": {
+        "rt64": "0546da7f98d20d1c"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "df2a9755cba052c1.png",
+      "hashes": {
+        "rt64": "df2a9755cba052c1"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "78ef1271e2fdf3a4.png",
+      "hashes": {
+        "rt64": "78ef1271e2fdf3a4"
+      },
+      "operation": "preload",
+      "shift": "none"
+    },
+    {
+      "path": "eae30758a8630016.png",
+      "hashes": {
+        "rt64": "eae30758a8630016"
+      },
+      "operation": "preload",
+      "shift": "none"
+    }
+  ]
+}
